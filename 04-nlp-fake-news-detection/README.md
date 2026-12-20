@@ -2,6 +2,8 @@
 
 **Notebook:** [fake_news_detection_word2vec.ipynb](fake_news_detection_word2vec.ipynb) · **Report:** [report.pdf](report.pdf) · Team project with **Lavakumarreddy**
 
+**Learn the topic:** [concepts from scratch to advanced](learn/1-concepts.md) · [how it was used in this project](learn/2-project-walkthrough.md) · [cheat sheet and self-check](learn/3-cheatsheet-and-questions.md)
+
 ## Problem
 The task is to classify news articles as true or fake from their meaning, not just keywords, using semantic word embeddings.
 
