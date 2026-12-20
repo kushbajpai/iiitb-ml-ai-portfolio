@@ -1,0 +1,10 @@
+data/
+*.csv
+*.h5
+*.keras
+*.ckpt
+checkpoints/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+*.zip
