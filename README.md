@@ -10,7 +10,7 @@ These are the projects I completed in IIIT Bangalore and upGrad's PG programme i
 | 02 | [Waste segregation](02-cnn-waste-segregation/) | CNN from scratch (TensorFlow/Keras), 7 classes | Validation accuracy **67.9%** |
 | 03 | [Stock price prediction](03-rnn-stock-prices/) | Simple RNN vs LSTM vs GRU, hyperparameter sweep | GRU RMSE **1.43** (MSFT) |
 | 04 | [Fake news detection](04-nlp-fake-news-detection/) | spaCy lemmatisation, Word2Vec embeddings, classical classifiers | Accuracy **0.86**, F1 0.857 |
-| 05 | [Image generation](05-image-generation-gan-vae-diffusion/) | GAN and convolutional VAE on Fashion-MNIST | VAE loss 278.5, clustered latent space |
+| 05 | [Image generation](05-image-generation-gan-vae/) | GAN and convolutional VAE on Fashion-MNIST | VAE loss 278.5, clustered latent space |
 | 06 | [Syntactic processing](06-syntactic-processing/) | N-gram and classifier-based POS taggers, spaCy | Classifier tagger **93.75%** |
 
 ## Tools
