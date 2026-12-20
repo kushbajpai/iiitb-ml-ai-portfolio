@@ -8,6 +8,8 @@
 | [gan_fashion_mnist.ipynb](gan_fashion_mnist.ipynb) | A DCGAN-style generator and discriminator trained adversarially to produce new clothing images |
 | [vae_fashion_mnist.ipynb](vae_fashion_mnist.ipynb) | A convolutional VAE (sampler, encoder, decoder) that generates images and visualises the 2-D latent space |
 
+**Learn the topic:** [concepts from scratch to advanced](learn/1-concepts.md) · [how it was used in this project](learn/2-project-walkthrough.md) · [cheat sheet and self-check](learn/3-cheatsheet-and-questions.md)
+
 ## Problem
 The goal is to learn how generative models create new, realistic images, and how GANs and VAEs differ in training and in output.
 
@@ -19,7 +21,7 @@ The goal is to learn how generative models create new, realistic images, and how
 - **VAE:** the encoder maps an image to a mean and log-variance, the reparameterised sampler draws a latent vector, and the decoder reconstructs the image. The loss is reconstruction plus KL divergence.
 
 ## Result
-These are generative models, so the results are the sample grids in each notebook. For the VAE, total loss fell to **278.5** after 5 epochs (reconstruction 271.3, KL 7.2), and the encoded test images form distinct clusters by garment type in the latent space.
+These are generative models, so the results are the sample grids in each notebook. For the VAE, total loss fell to **278.5** after 5 epochs (reconstruction 271.3, KL 7.2), and the encoded images form distinct clusters by garment type in the latent space.
 
 ## What I'd do next
 - Measure sample quality with FID instead of judging it by eye.

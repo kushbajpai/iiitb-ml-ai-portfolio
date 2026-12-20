@@ -2,6 +2,8 @@
 
 **Notebook:** [cnn_waste_segregation.ipynb](cnn_waste_segregation.ipynb)
 
+**Learn the topic:** [concepts from scratch to advanced](learn/1-concepts.md) · [how it was used in this project](learn/2-project-walkthrough.md) · [cheat sheet and self-check](learn/3-cheatsheet-and-questions.md)
+
 ## Problem
 The goal is to sort waste images into seven material classes, so that recycling can be automated and less waste goes to landfill.
 

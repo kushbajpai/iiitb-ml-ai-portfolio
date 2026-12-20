@@ -2,6 +2,8 @@
 
 **Notebook:** [bike_sharing_linear_regression.ipynb](bike_sharing_linear_regression.ipynb) · **Subjective answers:** [subjective_questions.pdf](subjective_questions.pdf)
 
+**Learn the topic:** [concepts from scratch to advanced](learn/1-concepts.md) · [how it was used in this project](learn/2-project-walkthrough.md) · [cheat sheet and self-check](learn/3-cheatsheet-and-questions.md)
+
 ## Problem
 BoomBikes, a US bike-sharing provider, lost revenue during COVID-19 and wanted to know which factors drive daily demand, so it could plan for the recovery.
 
